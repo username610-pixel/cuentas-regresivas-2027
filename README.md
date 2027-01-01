@@ -1,8 +1,6 @@
-# Dessa’s World — Adiós 2026, hola 2027
+# Dessa’s World — Panel público
 
-Sitio original publicado en GitHub Pages, con las imágenes incrustadas en el HTML.
+Panel con actividades, galería, votaciones, comunicados y el juego de Serpientes & Escaleras.
 
-- [Abrir Dessa’s World](https://username610-pixel.github.io/cuentas-regresivas-2027/)
-- Sitio independiente: [Special’s Flowers](https://username610-pixel.github.io/specials-flowers/)
-
-GitHub Pages sirve este sitio desde `main` (raíz del repositorio).
+- [Abrir el panel](https://username610-pixel.github.io/cuentas-regresivas-2027/)
+- [Special’s Flowers](https://username610-pixel.github.io/specials-flowers/)
